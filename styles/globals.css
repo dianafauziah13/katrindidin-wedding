@@ -162,6 +162,31 @@ body {
   padding-left: 3rem;
 }
 
+
+.gift-fullbg {
+  position: relative;
+  min-height: 100vh;
+  background: url('/img/katrin-gift.jpg') no-repeat center center scroll;
+  background-size: cover;
+  box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.4);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.gift-box {
+  max-width: 400px;
+  background: rgba(0, 0, 0, 0.5);
+  border-radius: 15px;
+}
+
+.dana-box {
+  background: white;
+  color: black;
+  text-align: center;
+}
+
+
 .ico-flower {
   height: 8rem;
   display: block;
@@ -237,6 +262,36 @@ body {
   background-size: cover;
   box-shadow: inset 0 0 0 2000px rgba(0, 0, 0, 0.4);
 }
+
+
+.persembahan-fullbg {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+.persembahan-fullbg video {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* agar video menutupi seluruh layar */
+  z-index: -1; /* taruh di belakang konten */
+}
+
+.persembahan-fullbg::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.4); /* efek gelap overlay */
+  z-index: 0;
+}
+
 
 .event-section {
   background: url('/img/katrin-bg-next.jpg') no-repeat center center scroll;

@@ -26,6 +26,7 @@ import {
   storyData,
   imgGallery,
 } from '../config/data';
+import GiftSection from '../components/gift-section';
 
 const Home = () => {
   const router = useRouter();
@@ -33,7 +34,7 @@ const Home = () => {
   const {place, session, guest} = router.query;
 
 
-  const urlAudio = '/music/katrinDebu.mp3';
+  const urlAudio = '/music/katrin-audioFix.mp3';
   const [playing, setPlaying, toggle] = useAudio(urlAudio) as any;
 
   const [showCover, setShowCover] = React.useState(true);
@@ -156,13 +157,22 @@ React.useEffect(() => {
             <ConfirmSection guestName={guestName} place={placeName} />
           )}
           <GreetingsSection /> */}
+
+          <section className="persembahan-fullbg">
+            <video autoPlay muted loop playsInline>
+              <source src="/img/persembahan.mp4" type="video/mp4" />
+              Your browser does not support the video tag.
+            </video>
+          </section>
+
+          <GiftSection></GiftSection>
           <FooterSection place={placeName} />
-          <FloatingQR
+          {/* <FloatingQR
             show={showQR}
             onClick={onShowQR}
             onHide={onHideQR}
             place={placeName}
-          />
+          /> */}
           <FloatingToggleMusic toggle={toggle} playing={playing} />
           {visibleScrollTop && <FloatingScrollUp onClick={goScrollUp} />}
           {/* <ModalProtocol show={showProtocol} place={placeName} /> */}
