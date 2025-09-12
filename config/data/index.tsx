@@ -22,7 +22,7 @@ export const dtCouple = [
 ];
 
 export const eventTlg = {
-  akad: moment('2025-07-23 08:00'),
+  akad: moment('2025-09-27 08:00'),
   startResepsi: moment('2025-09-27 09:00'),
   endResepsi: moment('2025-09-27 15:30'),
   location: 'https://maps.app.goo.gl/j78KAhtwq5BCK9Qo6',

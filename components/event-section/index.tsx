@@ -89,10 +89,10 @@ const EventSection = (props: EventProps) => {
                 />
                 <Card.Title className="title mt-2 mb-4">Akad</Card.Title>
                 <Card.Text className="text mb-3">
-                  {props.eventTlg.akad.format('dddd, DD MMMM YYYY')}
+                  Rabu, 23 Juli 2025
                 </Card.Text>
                 <Card.Text className="text-small">
-                  {props.eventTlg.akad.format('HH:mm')} WIB - 10.00 WIB
+                  09:00 WIB - 10:00 WIB
                 </Card.Text>
               </Card.Body>
             </Card>
