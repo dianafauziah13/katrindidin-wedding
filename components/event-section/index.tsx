@@ -106,12 +106,18 @@ const EventSection = (props: EventProps) => {
                 <img src="/img/ico-couple.png" className="ico-ring mb-4" />
                 <Card.Title className="title mt-2 mb-4">Resepsi</Card.Title>
                 <Card.Text className="text mb-3">
+                  Sabtu, 27 September 2025
+                </Card.Text>
+                <Card.Text className="text-small">
+                  09:00 WIB - 15:30 WIB
+                </Card.Text>
+                {/* <Card.Text className="text mb-3">
                   {props.eventTlg.startResepsi.format('dddd, DD MMMM YYYY')}
                 </Card.Text>
                 <Card.Text className="text-small">
                   {props.eventTlg.startResepsi.format('HH:mm')} WIB -{' '}
                   {props.eventTlg.endResepsi.format('HH:mm')} WIB
-                </Card.Text>
+                </Card.Text> */}
               </Card.Body>
             </Card>
           </Col>
