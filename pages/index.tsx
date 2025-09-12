@@ -160,7 +160,7 @@ React.useEffect(() => {
 
           <section className="persembahan-fullbg">
             <video autoPlay muted loop playsInline>
-              <source src="/img/persembahan.mp4" type="video/mp4" />
+              <source src="/img/persembahan-fix.mp4" type="video/mp4" />
               Your browser does not support the video tag.
             </video>
           </section>
